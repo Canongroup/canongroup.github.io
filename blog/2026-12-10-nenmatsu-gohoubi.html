@@ -18,24 +18,27 @@ nav ul { display: flex; list-style: none; gap: 28px; }
 nav a { font-size: 14px; letter-spacing: 0.05em; }
 nav a:hover { color: #b08d57; }
 .blog-article { max-width: 760px; margin: 0 auto; padding: 60px 20px 80px; }
-.blog-meta { display: flex; gap: 12px; align-items: center; margin-bottom: 16px; font-size: 13px; color: #999; }
+.blog-meta { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; font-size: 13px; color: #999; }
 .blog-meta span:last-child { background: #f5efe6; color: #b08d57; padding: 3px 10px; border-radius: 20px; font-size: 12px; }
-.blog-article h1 { font-size: 28px; line-height: 1.5; margin-bottom: 30px; }
+.blog-article h1 { font-size: 28px; line-height: 1.5; margin-bottom: 24px; }
 .article-body p { margin-bottom: 20px; font-size: 15px; }
-.article-body h2 { font-size: 20px; margin: 45px 0 15px; padding-bottom: 8px; border-bottom: 2px solid #b08d57; }
+.article-body h2 { font-size: 20px; margin: 40px 0 16px; padding-bottom: 8px; border-bottom: 2px solid #b08d57; }
 .article-body ul { margin: 0 0 20px 20px; font-size: 15px; }
-.article-body li { margin-bottom: 8px; }
-.article-body img { margin: 30px 0; border-radius: 8px; }
-.closing { margin-top: 40px; padding: 25px; background: #faf7f2; border-radius: 8px; }
-.back-link { margin-top: 50px; }
-.back-link a { color: #b08d57; font-size: 14px; }
-footer { background: #333; color: #fff; padding: 50px 20px; }
-.footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 30px; }
-.footer-inner h3 { font-size: 16px; margin-bottom: 10px; }
-.footer-inner p { font-size: 13px; color: #ccc; }
-.copyright { text-align: center; padding: 20px; font-size: 12px; color: #999; background: #2a2a2a; }
-@media (max-width: 768px) {
-  nav ul { display: none; }
+.article-body li { margin-bottom: 6px; }
+.article-body img { border-radius: 8px; margin: 10px 0 20px; }
+.back-link { display: inline-block; margin-top: 40px; padding: 12px 28px; border: 1px solid #b08d57; color: #b08d57; border-radius: 30px; font-size: 14px; }
+footer { background: #2c2c2c; color: #ccc; padding: 50px 20px 30px; }
+.footer-inner { max-width: 1100px; margin: 0 auto; }
+.footer-logo { font-size: 20px; font-weight: bold; letter-spacing: 0.12em; color: #fff; margin-bottom: 30px; }
+.footer-logo span { color: #b08d57; }
+.footer-shops { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-bottom: 30px; }
+.footer-shop h3 { color: #fff; font-size: 15px; margin-bottom: 8px; }
+.footer-shop p { font-size: 13px; line-height: 1.8; color: #aaa; }
+.footer-bottom { border-top: 1px solid #444; padding-top: 20px; font-size: 12px; color: #888; text-align: center; }
+@media (max-width: 640px) {
+  nav ul { gap: 14px; }
+  nav a { font-size: 12px; }
+  .blog-article { padding: 40px 20px 60px; }
   .blog-article h1 { font-size: 22px; }
 }
 </style>
@@ -46,62 +49,58 @@ footer { background: #333; color: #fff; padding: 50px 20px; }
     <a href="../index.html" class="logo">Canon <span>Group</span></a>
     <nav>
       <ul>
-        <li><a href="../index.html#about">About</a></li>
-        <li><a href="../index.html#salons">Salons</a></li>
-        <li><a href="../staff.html">Staff</a></li>
-        <li><a href="index.html">Blog</a></li>
-        <li><a href="../recruit.html">Recruit</a></li>
+        <li><a href="../index.html">TOP</a></li>
+        <li><a href="../staff.html">STAFF</a></li>
+        <li><a href="index.html">BLOG</a></li>
+        <li><a href="../recruit.html">RECRUIT</a></li>
       </ul>
     </nav>
   </div>
 </header>
-<main class="blog-article">
-  <div class="blog-meta">
-    <span>2026.12.10</span>
-    <span>おすすめメニュー</span>
-  </div>
-  <h1>年末のご褒美に、髪質改善で整える</h1>
-  <div class="article-body">
-    <p>「1年がんばった髪を、年末にきれいに整えたい…」<br>「カラーや毎日のケアで、髪が疲れている気がする…」<br>そんなお悩みはありませんか？</p>
-    <p>1年の終わりは、カラーや紫外線、毎日のドライヤーやアイロンで、髪にダメージが積み重なっている時期です。表面だけのケアでは手触りが戻りにくく、髪の内側から整えることが大切になります。年末のご褒美として、1年の疲れを整えておくのがおすすめです。</p>
-    <h2>髪質改善で、髪の内側から整えます</h2>
-    <p>髪質改善トリートメントは、髪の内側にうるおいを補いながら、広がりやパサつきの原因になるダメージを整えるケアです。髪の状態に合わせて処理剤を使い分けることで、重たくなりすぎず、自然なツヤとまとまりを目指します。カラーをした髪も、カラーをしていない髪も、髪の状態を見ながらケアの組み合わせを変えることが大切です。</p>
-    <ul>
-      <li>1年のダメージを、年末に整えたい</li>
-      <li>パサつきや広がりを抑えたい</li>
-      <li>ツヤのある、まとまりやすい髪にしたい</li>
-      <li>年明けも、きれいな状態で迎えたい</li>
-    </ul>
-    <p>このようなお悩みがある方におすすめです。</p>
-    <img src="../images/blog/2026-12-10-nenmatsu-gohoubi.jpg" alt="ダークロングの後ろ姿">
-    <h2>整えた髪を、長く保つために</h2>
-    <p>髪質改善の仕上がりを長く保つには、乾かす前のアウトバストリートメントで摩擦や熱から守ることがポイントです。シャンプーはぬるま湯で優しく洗い、根元から毛先に向かって乾かすだけでも、まとまりが変わってきます。冬は空気の乾燥で髪が広がりやすい季節でもあるので、ホームケアとサロンケアをあわせて整えておくことで、年末年始の忙しい時期でも、まとまりのある状態を保ちやすくなります。</p>
-    <p>次回の来店目安も、カウンセリングで一緒に決めていきます。</p>
-    <p class="closing">年末のご褒美に、ツヤのある髪で新年を迎えませんか。ぜひ一度ご相談ください。</p>
-  </div>
-  <div class="back-link">
-    <a href="index.html">← ブログ一覧に戻る</a>
-  </div>
+<main>
+  <article class="blog-article">
+    <div class="blog-meta"><span>2026.12.10</span><span>おすすめメニュー</span></div>
+    <h1>年末のご褒美に、髪質改善で整える</h1>
+    <div class="article-body">
+      <p>「1年がんばった髪を、年末にきれいに整えたい…」<br>「カラーや毎日のケアで、髪が疲れている気がする…」<br>そんなお悩みはありませんか？</p>
+      <p>1年の終わりは、カラーや紫外線、毎日のドライヤーやアイロンで、髪にダメージが積み重なっている時期です。表面だけのケアでは手触りが戻りにくく、髪の内側から整えることが大切になります。年末のご褒美として、1年の疲れを整えておくのがおすすめです。</p>
+      <h2>髪質改善で、髪の内側から整えます</h2>
+      <p>髪質改善トリートメントは、髪の内側にうるおいを補いながら、広がりやパサつきの原因になるダメージを整えるケアです。髪の状態に合わせて処理剤を使い分けることで、重たくなりすぎず、自然なツヤとまとまりを目指します。カラーをした髪も、カラーをしていない髪も、髪の状態を見ながらケアの組み合わせを変えることが大切です。</p>
+      <ul>
+        <li>1年のダメージを、年末に整えたい</li>
+        <li>パサつきや広がりを抑えたい</li>
+        <li>ツヤのある、まとまりやすい髪にしたい</li>
+        <li>年明けも、きれいな状態で迎えたい</li>
+      </ul>
+      <p>このようなお悩みがある方におすすめです。</p>
+      <img src="../images/blog/2026-12-10-nenmatsu-gohoubi.jpg" alt="ダークロングの後ろ姿">
+      <h2>整えた髪を、長く保つために</h2>
+      <p>髪質改善の仕上がりを長く保つには、乾かす前のアウトバストリートメントで摩擦や熱から守ることがポイントです。シャンプーはぬるま湯で優しく洗い、根元から毛先に向かって乾かすだけでも、まとまりが変わってきます。冬は空気の乾燥で髪が広がりやすい季節でもあるので、ホームケアとサロンケアをあわせて整えておくことで、年末年始の忙しい時期でも、まとまりのある状態を保ちやすくなります。</p>
+      <p>次回の来店目安も、カウンセリングで一緒に決めていきます。</p>
+      <p>年末のご褒美に、ツヤのある髪で新年を迎えませんか。ぜひ一度ご相談ください。</p>
+    </div>
+    <a href="index.html" class="back-link">← ブログ一覧に戻る</a>
+  </article>
 </main>
 <footer>
   <div class="footer-inner">
-    <div>
-      <h3>Canon bell</h3>
-      <p>〒150-0001 東京都渋谷区神宮前4-24-3</p>
-      <p>TEL: 03-6434-7322</p>
+    <div class="footer-logo">Canon <span>Group</span></div>
+    <div class="footer-shops">
+      <div class="footer-shop">
+        <h3>Canon bell 町田店</h3>
+        <p>〒194-0013 東京都町田市原町田6-11-5<br>コメットビル 1F</p>
+      </div>
+      <div class="footer-shop">
+        <h3>Canon bell 相模大野店</h3>
+        <p>〒252-0303 神奈川県相模原市南区相模大野3-11-3<br>グリーンハウス 1F</p>
+      </div>
+      <div class="footer-shop">
+        <h3>Canon deux 町田店</h3>
+        <p>〒194-0013 東京都町田市原町田6-11-2<br>町田Yビル 2F</p>
+      </div>
     </div>
-    <div>
-      <h3>Canon for men</h3>
-      <p>〒150-0001 東京都渋谷区神宮前4-24-3</p>
-      <p>TEL: 03-6434-7322</p>
-    </div>
-    <div>
-      <h3>Canon</h3>
-      <p>〒150-0001 東京都渋谷区神宮前4-24-3</p>
-      <p>TEL: 03-6434-7322</p>
-    </div>
+    <div class="footer-bottom">© 2026 Canon Group. All rights reserved.</div>
   </div>
 </footer>
-<div class="copyright">© Canon Group</div>
 </body>
 </html>
